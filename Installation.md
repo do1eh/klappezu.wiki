@@ -23,7 +23,7 @@
 
 ##Autostart
 
-Um nicht bie jedem Neustart des Raspberry Pi den Server und das Skript neu starten zu müssen wird nun der Server und das Skript als initD Skript eingerichtet, so dass beides beim Start des Pi automatisch startet.
+Um nicht bei jedem Neustart des Raspberry Pi den Server und das Skript neu starten zu müssen wird nun der Server und das Skript als initD Skript eingerichtet, so dass beides beim Start des Pi automatisch startet.
 
 Um die Ausgaben beiden Anwendungen in einer ssh Sitzung kontrollieren zu können werden beide jeweils in einer Screen instanz gestartet.
 
