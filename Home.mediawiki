@@ -7,6 +7,22 @@ Wohnt man in der nähe eines Flughafens, dann können startende Flugzeuge sehr s
 Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welches die Flugdaten der Flugzeuge im ADS-B Format zu empfängt. Diese Daten werden per json abgerufen und entsprechend aufbereitet.
 
 ==Dateien==
+{| class="wikitable"
+|!Datei
+|!Beschreibung
+|-
+|klappezu.py
+|eigentliches skript
+|-
+|klappe.sh
+|shellskript wird für den Screenaufruf benötigt
+|–
+|initdump1090.sh
+|initD Skript (autostart dump1090 Server in Screen Instanz) 
+|-
+|initklappezu.sh
+||initD Skript (autostart klappezu.py in Screen Instanz) 
+|}
 
 ==Konfiguration==
 Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeilen in `klappezu.py` entsprechend angepasst werden:
