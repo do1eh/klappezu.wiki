@@ -1,17 +1,17 @@
-# Kurzbeschreibung von Klappezu
+=Kurzbeschreibung von Klappezu=
 
-## Einleitung
+==Einleitung==
 Wohnt man in der nähe eines Flughafens, dann können startende Flugzeuge sehr störend sein. Die Idee hinter diesem Projekt ist es mit Hilfe eines Raspberry Pi jedes mal wenn ein Flufzeug über das Haus fliegt automatisch alle Fenster zu schließen. Hierzu wird einfach der GPIO 4 geschaltet. Wie die Steuerung der Fenster zu bewerkstelligen ist, bleibt dem jeweiligen Anwender überlassen.
 
-## Arbeitsweise 
+==Arbeitsweise== 
 Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welches die Flugdaten der Flugzeuge im ADS-B Format zu empfängt. Diese Daten werden per json abgerufen und entsprechend aufbereitet.
 
-## Dateien
+==Dateien==
 
-
-## Konfiguration
+==Konfiguration==
 Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeilen in `klappezu.py` entsprechend angepasst werden:
 
+<code>
 `#Maximale Flughöhe `<br>
 `maxh=12000`<br>
 
@@ -26,3 +26,4 @@ Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeile
 `#Unten links:`<br>
 `latUL= 51.204314`<br>
 `lonUL= 6.503428 `<br>
+</code>
