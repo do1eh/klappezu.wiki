@@ -1,6 +1,6 @@
 #Installation auf Raspberry Pi#
 
-##Installation Software
+##Installation nötiger Software
 1. dump9012 installieren (siehe http://www.satsignal.eu/raspberry-pi/dump1090.html)<br>
 2. requests installieren: `sudo apt-get install python-requests`<br>
 3. screen installieren: `sudo apt-get install screen`<br>
@@ -8,7 +8,10 @@
    Starten des Servers: `dump1090 --interactive --net --aggressive --enable-agc`<br>
    Browser öffnen: `http://ip_des-pi:8080`<br>
    Jetzt sollte eine Googlekarte mit den Flugzeugen die empfangen werden erscheinen.<br>
-5. Wenn alles geklappt hat: Skript von DO1EH auf pi kopieren (Github)
+
+## Installation Skript
+1. Ins Homeverzeichnis wechseln: `cd ~` 
+5. Wenn alles geklappt hat: Skript von DO1EH auf pi kopieren:
 6. Parameter im Skript einstellen wann die Fenster geschlossen weden sollen:<br>
    `sudo nano klappezu.py`<br>
    Relativ weit oben kann man folgendes anpassen:<br>
