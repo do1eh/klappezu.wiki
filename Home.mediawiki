@@ -8,8 +8,8 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 
 ==Dateien==
 {| class="wikitable"
-|!Datei
-|!Beschreibung
+!Datei
+!Beschreibung
 |-
 |klappezu.py
 |eigentliches skript
@@ -21,7 +21,7 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 |initD Skript (autostart dump1090 Server in Screen Instanz) 
 |-
 |initklappezu.sh
-||initD Skript (autostart klappezu.py in Screen Instanz) 
+|initD Skript (autostart klappezu.py in Screen Instanz) 
 |}
 
 ==Konfiguration==
