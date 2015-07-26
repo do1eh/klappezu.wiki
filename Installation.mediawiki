@@ -1,8 +1,8 @@
 =Kurzanleitung Klappezu=
 
-1. dump9012 installieren (siehe http://www.satsignal.eu/raspberry-pi/dump1090.html)
-2. requests installieren: `sudo apt-get install python-requests`
-3. screen installieren: `sudo apt-get install screen`
+1. dump9012 installieren (siehe http://www.satsignal.eu/raspberry-pi/dump1090.html)<br>
+2. requests installieren: `sudo apt-get install python-requests`<br>
+3. screen installieren: `sudo apt-get install screen`<br>
 4. Testen:<br>
    Starten des Servers: `dump1090 --interactive --net --aggressive --enable-agc`<br>
    Browser öffnen: `http://ip_des-pi:8080`<br>
