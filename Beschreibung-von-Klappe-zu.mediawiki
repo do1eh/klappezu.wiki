@@ -47,7 +47,7 @@ lonOR= 6.721438
 latUL= 51.204314
 lonUL= 6.503428
 </pre>
-Die Koordianten können einfach per copy und paste aus googlemaps übernommen werden.
+Die Koordianten können einfach per copy und paste aus Google Maps übernommen werden.
 
 
 ==Benutzung==
