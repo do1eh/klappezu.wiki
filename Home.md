@@ -6,8 +6,10 @@ Wohnt man in der nähe eines Flughafens, dann können startende Flugzeuge sehr s
 ## Arbeitsweise 
 Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welches die Flugdaten der Flugzeuge im ADS-B Format zu empfängt. Diese Daten werden per json abgerufen und entsprechend aufbereitet.
 
+## Dateien
+
 ## Konfiguration
-Um das Skript an die eigenen Bedürfnisse anzupassen müssen die Folgenden Zeilen entsprechend angepasst werden:
+Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeilen in > klappezu.py entsprechend angepasst werden:
 
 `#Maximale Flughöhe `<br>
 `maxh=12000`<br>
