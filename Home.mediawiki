@@ -8,8 +8,9 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 
 ## Dateien
 
+
 ## Konfiguration
-Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeilen in > klappezu.py entsprechend angepasst werden:
+Um das Skript an die eigenen Bedürfnisse anzupassen müssen die folgenden Zeilen in `klappezu.py` entsprechend angepasst werden:
 
 `#Maximale Flughöhe `<br>
 `maxh=12000`<br>
