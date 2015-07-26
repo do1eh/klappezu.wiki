@@ -18,7 +18,8 @@
    Relativ weit oben kann man folgendes anpassen:<br>
    Maximale Höhe die ein Flugzeug fliegen darf<br>
    Richtung in die die Flieger fliegen dürfen<br>
-   Koordinatenquadrat (oben rechts, unten links). Einfach in googlemaps irgendwohin klicken und die<br>
+   Koordinatenquadrat (oben rechts, unten links).<br>
+   Einfach in googlemaps irgendwohin klicken und die<br>
    Koordianten copy und pasten.<br>
 
 ##Autostart
