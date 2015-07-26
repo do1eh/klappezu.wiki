@@ -47,8 +47,8 @@ lonOR= 6.721438
 latUL= 51.204314
 lonUL= 6.503428
 </pre>
-Die Koordianten können einfach per copy und paste aus googlemaps übernommen werden:
-[[file:maps.png]]
+Die Koordianten können einfach per copy und paste aus googlemaps übernommen werden.
+
 
 ==Benutzung==
 Wenn die [[Installation]] korrekt durchgeführt wurde sollte eine mit einem 470Ohm Vorwiderstand an GPIO 4 angeschlossene LED immer dann leuchten, wenn sich ein Flugzeug innerhalb der angegebenen Parameter befindet.
