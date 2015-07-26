@@ -1,5 +1,5 @@
 __NOTOC__
-=Kurzbeschreibung von Klappezu=
+=Kurzbeschreibung=
 
 ==Einleitung==
 Wohnt man in der nähe eines Flughafens, dann können startende Flugzeuge sehr störend sein. Die Idee hinter diesem Projekt ist es mit Hilfe eines Raspberry Pi jedes mal wenn ein Flufzeug über das Haus fliegt automatisch alle Fenster zu schließen. Hierzu wird einfach der GPIO 4 geschaltet. Wie die Steuerung der Fenster zu bewerkstelligen ist, bleibt dem jeweiligen Anwender überlassen.
@@ -48,3 +48,14 @@ lonUL= 6.503428
 
 ==Benutzung==
 Wenn die [[Installation]] korrekt durchgeführt wurde sollte eine mit einem 470Ohm Vorwiderstand an GPIO 4 angeschlossene LED immer dann leuchten, wenn sich ein Flugzeug innerhalb der angegebenen Parameter befindet.
+
+Zusätzlich macht das Skript Ausgaben wie z.B.:
+
+<pre>
+Fenster offen seit 20:23:00 Uhr.
+Schließe Fenster für Flug BER1234 um 20:31:25 Uhr.
+Fenster offen seit 20:33:04 Uhr.
+</pre>  
+
+Um diese anzuzeigen verbindet man sich mit der im initscript angelegten Screen session:
+<pre>screen -r klappezu</pre>
