@@ -22,6 +22,7 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 |-
 |initklappezu.sh
 |initD Skript (autostart klappezu.py in Screen Instanz) 
+|-
 |}
 
 ==Konfiguration==
