@@ -9,17 +9,17 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 ## Konfiguration
 Um das Skript an die eigenen Bedürfnisse anzupassen müssen die Folgenden Zeilen entsprechend angepasst werden:
 
-`#Maximale Flughöhe `
-`maxh=12000`
+`#Maximale Flughöhe `<br>
+`maxh=12000`<br>
 
-`#Richtung des Fluges in Grad von-bis`
-`richtungVon=0`
-`richtungBis=360`
+`#Richtung des Fluges in Grad von-bis`<br>
+`richtungVon=0`<br>
+`richtungBis=360`<br>
 
-`#Koordinaten des Planquadrats festlegen:`
-`#Oben rechts:`
-`latOR= 51.314961`
-`lonOR= 6.721438`
-`#Unten links:`
-`latUL= 51.204314`
-`lonUL= 6.503428 `
+`#Koordinaten des Planquadrats festlegen:`<br>
+`#Oben rechts:`<br>
+`latOR= 51.314961`<br>
+`lonOR= 6.721438`<br>
+`#Unten links:`<br>
+`latUL= 51.204314`<br>
+`lonUL= 6.503428 `<br>
