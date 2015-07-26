@@ -16,7 +16,7 @@ Das Skript nutzt einen DVB-T Stick in Verbindung mit dem Pogramm dump1090 welche
 |-
 |klappe.sh
 |shellskript wird für den Screenaufruf benötigt
-|–
+|-
 |initdump1090.sh
 |initD Skript (autostart dump1090 Server in Screen Instanz) 
 |-
