@@ -23,6 +23,17 @@ Um nicht bie jedem Neustart des Raspberry Pi den Server und das Skript neu start
 
 Um die Ausgaben beiden Anwendungen in einer ssh Sitzung kontrollieren zu können werden beide jeweils in einer Screen instanz gestartet.
 
-1. Kopieren der beiden Startskripte nach init.d
-   `sudo cp klappezu.sh/etc/init.d/`<br>
-   `sudo cp dump1090.sh/etc/init.d/`<br>
+1. Kopieren der beiden Startskripte nach init.d<br><br>
+   `sudo mv klappezu.sh/etc/init.d/`<br>
+   `sudo mv dump1090.sh/etc/init.d/`<br>
+
+2. Ausführbar machen der Skripte<br>
+   `sudo chmod +x /etc/init.d/klappezu.sh`<br>
+   `sudo chmod +x /etc/init.d/dump1090.sh`<br>
+
+3. Automatisches Starten der beiden skripte beim Systemstart<br>
+   `sudo update-rc.d klappezu.sh defaults`<br>
+   `sudo update-rc.d dump1090.sh defaults`<br>
+
+4. Reboot des Pi
+   `sudo reboot`
