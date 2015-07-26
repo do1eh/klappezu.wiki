@@ -11,7 +11,7 @@
 
 ## Installation Skript
 1. Ins Homeverzeichnis wechseln: `cd ~` 
-5. Wenn alles geklappt hat: Skript von DO1EH auf pi kopieren:
+5. Wenn alles geklappt hat: Skript von DO1EH auf pi kopieren: `git clone git://github.com/do1eh/klappezu.git`
 6. Parameter im Skript einstellen wann die Fenster geschlossen weden sollen:<br>
    `sudo nano klappezu.py`<br>
    Relativ weit oben kann man folgendes anpassen:<br>
