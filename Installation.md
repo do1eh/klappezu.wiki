@@ -41,3 +41,9 @@ Um die Ausgaben beiden Anwendungen in einer ssh Sitzung kontrollieren zu können
 
 4. Reboot des Pi
    `sudo reboot`
+
+5. Test ob alles geklappt hat:<br>
+   'screen -ls'<br><br>
+   Es sollten nun zwei Screen session angezeigt werden: dump1090 und klappezu.<br>
+   Ist dies nicht der Fall steckt vermutlich der DVB-T Stick nicht im USB-Port
+   
